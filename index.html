@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zach Altizer| Baseball analytics portfolio</title>
+<meta name="description" content="Zach's baseball statistics projects.">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbfbf8;--ink:#14233c;--muted:#566176;--line:#d5d9e0;--red:#b3262e}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1b30;--ink:#f1f0ea;--muted:#aab4c6;--line:#2c3b57;--red:#ee6a6f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.1rem/1.6 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;line-height:1.15;margin:0 0 .5rem}
+h1{font-size:clamp(2.2rem,7vw,3.5rem)}
+h2{font-size:1.7rem}
+h3{font-size:1.35rem}
+a{color:var(--ink);text-decoration-color:var(--red);text-underline-offset:.2em}
+nav{display:flex;justify-content:space-between;padding-top:1.25rem;padding-bottom:1.25rem}
+nav a{margin-left:1.25rem}
+header{display:flex;gap:2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:2.5rem;padding-bottom:2.5rem}
+header div{flex:1 1 18rem}
+header p{color:var(--muted);margin:0;max-width:32rem}
+.zone{width:9rem;height:auto}
+/* baseball stitching divider */
+.stitch{height:14px;border:0;margin:0;background:
+ linear-gradient(60deg,transparent 42%,var(--red) 42% 58%,transparent 58%) 0 0/14px 7px repeat-x,
+ linear-gradient(-60deg,transparent 42%,var(--red) 42% 58%,transparent 58%) 0 7px/14px 7px repeat-x}
+section{padding-top:2.5rem;padding-bottom:1rem}
+article{border-top:2px solid var(--ink);padding:1.25rem 0 1.5rem}
+article p{margin:.25rem 0 .75rem;max-width:40rem}
+.status{color:var(--muted)}
+footer{color:var(--muted);border-top:1px solid var(--line);margin-top:2rem;padding-top:1.5rem;padding-bottom:2rem}
+</style>
+</head>
+<body>
+<nav class="wrap">
+  <strong>Zach Altizer</strong>
+  <span><a href="#projects">Projects</a><a href="#contact">Contact</a></span>
+</nav>
+
+<header class="wrap">
+  <div>
+    <h1>Baseball questions, answered with data</h1>
+    <p>I’m Zach, and I build baseball statistics projects.</p>
+  </div>
+  <svg class="zone" viewBox="0 0 100 130" role="img" aria-label="Strike zone with one pitch on the low outside corner">
+    <g fill="none" stroke="currentColor" stroke-width="2">
+      <rect x="10" y="5" width="80" height="105"/>
+      <path d="M36.7 5v105M63.3 5v105M10 40h80M10 75h80" opacity=".35"/>
+      <path d="M25 122h50"/>
+    </g>
+    <circle cx="80" cy="99" r="8" style="fill:var(--red)"/>
+  </svg>
+</header>
+<hr class="stitch">
+
+<main class="wrap">
+  <section id="projects">
+    <h2>Projects</h2>
+    <!-- Copy one <article> block to add a new project -->
+    <article>
+      <h3>Tigers vs. Pitch Tracking</h3>
+      <p>Where do Tigers hitters get beat, and what should pitchers throw them? I compare each hitter by pitch location using swings and misses, weak contact and run value from Baseball Savant data.</p>
+      <p class="status">In progress</p>
+      <!-- When ready: <p><a href="YOUR-LINK">Read the analysis</a></p> -->
+    </article>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:altizerz@umich.edu">Email me</a> or see my code on <a href="https://github.com/altizerz">GitHub</a>.</p>
+  </section>
+</main>
+
+<footer class="wrap">© 2026 Zach Altizer</footer>
+</body>
+</html>
